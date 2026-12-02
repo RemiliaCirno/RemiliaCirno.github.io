@@ -14,7 +14,7 @@
     -webkit-font-smoothing:antialiased; }
   .wrap { max-width:680px; margin:0 auto; padding:72px 26px 96px; }
   .ttl { text-align:center; }
-  .logo { display:block; margin:0 auto 20px; filter:drop-shadow(0 0 14px rgba(120,220,160,.22)); }
+  .logo { display:block; margin:0 auto 20px; filter:drop-shadow(0 0 14px rgba(160,120,240,.22)); }
   .ttl h1 { font-size:34px; letter-spacing:.28em; font-weight:500; margin:0 0 14px; text-indent:.28em; color:#f3ece2; }
   .ttl .sub { font-size:12px; letter-spacing:.42em; color:var(--dim); text-indent:.42em; }
   .rule { width:52px; height:1px; background:var(--line); margin:30px auto 44px; }
@@ -24,6 +24,13 @@
   p { font-size:17px; line-height:2.05; margin:0 0 1.35em; text-indent:2em; color:var(--ink); text-align:justify; }
   .end { text-align:center; color:var(--dim); letter-spacing:.6em; font-size:12px; margin:52px 0 0; text-indent:.6em; }
   .sign { text-align:right; font-size:13px; color:var(--dim); letter-spacing:.16em; margin-top:34px; }
+
+  @keyframes logoBreathe{
+    0%,100%{ filter:drop-shadow(0 0 4px rgba(150,110,235,.12)) drop-shadow(0 0 8px rgba(150,110,235,.08)) }
+    50%    { filter:drop-shadow(0 0 20px rgba(182,146,255,.82)) drop-shadow(0 0 42px rgba(150,110,235,.50)) }
+  }
+  .logo{ animation:logoBreathe 3.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce){ .logo{ animation:none } }
 </style>
 </head>
 <body>
@@ -32,24 +39,24 @@
   <svg class="logo" width="64" height="64" viewBox="0 0 72 72" aria-label="恋之瞳">
     <defs>
       <radialGradient id="lg" cx="36%" cy="28%" r="78%">
-        <stop offset="0%" stop-color="#d8ffe6"/>
-        <stop offset="38%" stop-color="#79d39b"/>
-        <stop offset="72%" stop-color="#2c7a52"/>
-        <stop offset="100%" stop-color="#123c28"/>
+        <stop offset="0%" stop-color="#efe2ff"/>
+        <stop offset="38%" stop-color="#b096e8"/>
+        <stop offset="72%" stop-color="#6b4aa8"/>
+        <stop offset="100%" stop-color="#2b1850"/>
       </radialGradient>
     </defs>
     <circle cx="36" cy="36" r="22" fill="url(#lg)"/>
-    <circle cx="36" cy="36" r="22" fill="none" stroke="#a9f0c4" stroke-opacity=".28" stroke-width="1"/>
+    <circle cx="36" cy="36" r="22" fill="none" stroke="#d6c0ff" stroke-opacity=".28" stroke-width="1"/>
     <ellipse cx="27" cy="26" rx="6.2" ry="4.4" fill="#ffffff" opacity=".22" transform="rotate(-18 27 26)"/>
-    <path d="M20 37.5 Q36 46.6 52 37.5" fill="none" stroke="#0d2c1c" stroke-width="2.6" stroke-linecap="round"/>
-    <g stroke="#0d2c1c" stroke-width="1.9" stroke-linecap="round">
+    <path d="M20 37.5 Q36 46.6 52 37.5" fill="none" stroke="#1a0f2e" stroke-width="2.6" stroke-linecap="round"/>
+    <g stroke="#1a0f2e" stroke-width="1.9" stroke-linecap="round">
       <path d="M22.4 39.9 L20.4 44.6"/>
       <path d="M28.1 42.4 L27 47.3"/>
       <path d="M36 43.7 L36 48.8"/>
       <path d="M43.9 42.4 L45 47.3"/>
       <path d="M49.6 39.9 L51.6 44.6"/>
     </g>
-  </svg>
+</svg>
       <h1>被秋天忘掉</h1>
     <div class="sub">幻想乡 · 秋末</div>
   </div>

@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="/assets/koishi_eye_256.png" sizes="256x256">
 <link rel="apple-touch-icon" href="/assets/koishi_eye_256.png">
 <style>
-  :root{--ink:#e6ddd2;--dim:#8d8177;--bg:#0f0c0b;--line:#2a2320;--glow:rgba(120,220,160,.2);}
+  :root{--ink:#e6ddd2;--dim:#8d8177;--bg:#0f0c0b;--line:#2a2320;--glow:rgba(160,120,240,.2);}
   *{box-sizing:border-box}
   html,body{height:100%}
   body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#1a1513 0%,var(--bg) 62%);
@@ -25,7 +25,7 @@
   a.card{flex:1 1 250px;max-width:270px;display:block;text-decoration:none;color:var(--ink);
     border:1px solid #332b26;border-radius:4px;padding:26px 20px 24px;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012));
     transition:border-color .22s,background .22s,transform .22s}
-  a.card:hover{border-color:#46543f;background:rgba(120,220,160,.05);transform:translateY(-2px)}
+  a.card:hover{border-color:#46543f;background:rgba(160,120,240,.05);transform:translateY(-2px)}
   .k{display:block;font-size:11px;letter-spacing:.34em;color:#7fbd92;margin-bottom:12px;text-indent:.34em}
   .t{display:block;font-size:19px;letter-spacing:.14em;color:#f6efe5}
   .n{display:block;font-size:12px;color:#958878;letter-spacing:.06em;margin-top:11px}
@@ -34,6 +34,13 @@
   a.card.old:hover{border-color:#6b5c42;background:rgba(220,180,120,.05)}
   .foot{margin-top:46px;font-size:11px;letter-spacing:.3em;color:#6d655c;text-indent:.3em}
   @media (max-width:520px){h1{font-size:24px}.lead{font-size:13px}}
+
+  @keyframes logoBreathe{
+    0%,100%{ filter:drop-shadow(0 0 4px rgba(150,110,235,.12)) drop-shadow(0 0 8px rgba(150,110,235,.08)) }
+    50%    { filter:drop-shadow(0 0 20px rgba(182,146,255,.82)) drop-shadow(0 0 42px rgba(150,110,235,.50)) }
+  }
+  .logo{ animation:logoBreathe 3.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce){ .logo{ animation:none } }
 </style>
 </head>
 <body>
@@ -41,21 +48,21 @@
   <svg class="logo" width="62" height="62" viewBox="0 0 72 72" aria-label="恋之瞳">
     <defs>
       <radialGradient id="lg" cx="36%" cy="28%" r="78%">
-        <stop offset="0%" stop-color="#d8ffe6"/>
-        <stop offset="38%" stop-color="#79d39b"/>
-        <stop offset="72%" stop-color="#2c7a52"/>
-        <stop offset="100%" stop-color="#123c28"/>
+        <stop offset="0%" stop-color="#efe2ff"/>
+        <stop offset="38%" stop-color="#b096e8"/>
+        <stop offset="72%" stop-color="#6b4aa8"/>
+        <stop offset="100%" stop-color="#2b1850"/>
       </radialGradient>
     </defs>
     <circle cx="36" cy="36" r="22" fill="url(#lg)"/>
-    <circle cx="36" cy="36" r="22" fill="none" stroke="#a9f0c4" stroke-opacity=".28" stroke-width="1"/>
+    <circle cx="36" cy="36" r="22" fill="none" stroke="#d6c0ff" stroke-opacity=".28" stroke-width="1"/>
     <ellipse cx="27" cy="26" rx="6.2" ry="4.4" fill="#ffffff" opacity=".22" transform="rotate(-18 27 26)"/>
-    <path d="M20 37.5 Q36 46.6 52 37.5" fill="none" stroke="#0d2c1c" stroke-width="2.6" stroke-linecap="round"/>
-    <g stroke="#0d2c1c" stroke-width="1.9" stroke-linecap="round">
+    <path d="M20 37.5 Q36 46.6 52 37.5" fill="none" stroke="#1a0f2e" stroke-width="2.6" stroke-linecap="round"/>
+    <g stroke="#1a0f2e" stroke-width="1.9" stroke-linecap="round">
       <path d="M22.4 39.9 L20.4 44.6"/><path d="M28.1 42.4 L27 47.3"/><path d="M36 43.7 L36 48.8"/>
       <path d="M43.9 42.4 L45 47.3"/><path d="M49.6 39.9 L51.6 44.6"/>
     </g>
-  </svg>
+</svg>
   <h1>恋恋：被秋天忘掉</h1>
   <div class="sub">幻想乡 · 秋末</div>
   <div class="rule"></div>
